@@ -1,0 +1,13 @@
+# Python ve Sanal Ortam
+venv/
+__pycache__/
+
+# YOLO ve Model Dosyaları
+runs/
+*.pt
+
+# İşletim Sistemi Kalıntıları
+.DS_Store
+
+# Veri Seti (Büyük Boyutlu Dosyalar)
+datasets/
